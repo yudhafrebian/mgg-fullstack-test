@@ -1,0 +1,11 @@
+com\example\productsapi\bootstrap\DataBootstrap$ExternalImage.class
+com\example\productsapi\bootstrap\DataBootstrap$ExternalProduct.class
+com\example\productsapi\bootstrap\DataBootstrap$ProductsResponse.class
+com\example\productsapi\common\GlobalExceptionHandler.class
+com\example\productsapi\product\Product.class
+com\example\productsapi\product\ProductRepository.class
+com\example\productsapi\product\ProductController.class
+com\example\productsapi\product\ProductService.class
+com\example\productsapi\bootstrap\DataBootstrap.class
+com\example\productsapi\ProductsApiApplication.class
+com\example\productsapi\bootstrap\DataBootstrap$ExternalVariant.class
